@@ -243,7 +243,7 @@
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SudiptaCode&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=0" />
+  <img height="180em" src="https://gh-stats.com/api/SudiptaCode?show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
 </p>
 
 ---
