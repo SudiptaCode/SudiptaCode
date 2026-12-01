@@ -243,15 +243,9 @@
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://gh-stats.com/api/SudiptaCode?show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SudiptaCode&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.shion.dev/api?username=SudiptaCode&theme=dark&hide_border=false&include_all_commits=true&count_private=true" /><br/>
+  <img src="https://streak-stats.demolab.com/?user=SudiptaCode&theme=dark&hide_border=false" /><br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=SudiptaCode&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 </p>
 
 ---
@@ -259,7 +253,7 @@
 # 📈 Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SudiptaCode&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Sudipta's GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SudiptaCode&theme=tokyo-night&hide_border=true" alt="Sudipta's GitHub activity graph" />
 </p>
 
 ---
