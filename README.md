@@ -243,7 +243,7 @@
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-lyart-six-14.vercel.app/api?username=SudiptaCode&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SudiptaCode&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=0" />
 </p>
 
 ---
@@ -259,7 +259,7 @@
 # 📈 Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SudiptaCode&theme=tokyo-night&hide_border=true" alt="Sudipta's GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SudiptaCode&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Sudipta's GitHub activity graph" />
 </p>
 
 ---
